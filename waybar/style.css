@@ -1,0 +1,26 @@
+* {
+    font-family: "JetBrainsMono Nerd Font", "Noto Sans", sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+window#waybar {
+    background-color: transparent; /* Fondo invisible */
+}
+
+/* Las tres píldoras flotantes */
+.modules-left, .modules-center, .modules-right {
+    background-color: #24273A; /* Color oscuro Catppuccin */
+    color: #CAD3F5; /* Color del texto Catppuccin */
+    border-radius: 20px; /* Bordes súper redondos */
+    padding: 4px 15px;
+    margin-top: 10px; /* Separación del borde de arriba */
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+/* Para que los botones de los escritorios no queden pegados */
+#workspaces button {
+    color: #CAD3F5;
+    padding: 0 5px;
+}

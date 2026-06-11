@@ -1,0 +1,20 @@
+window, #window {
+    background-color: transparent;
+    border-radius: 16px;
+}
+
+#outer-box {
+    margin: 8px;
+    padding: 8px;
+    background-color: #1e1e2e;
+    border-radius: 16px;
+}
+
+#input {
+    margin-bottom: 8px;
+    border-radius: 10px;
+}
+
+#entry:selected {
+    border-radius: 10px;
+}

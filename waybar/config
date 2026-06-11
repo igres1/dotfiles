@@ -1,0 +1,41 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 40,
+    "spacing": 10,
+    "modules-left": ["hyprland/workspaces"],
+    "modules-center": ["clock"],
+    "modules-right": ["network", "pulseaudio", "battery", "tray"],
+
+    "hyprland/workspaces": {
+        "format": "{icon}",
+        "format-icons": {
+            "active": "",
+            "default": "",
+            "empty": ""
+        },
+        "persistent-workspaces": {
+            "*": 4
+        }
+    },
+    "clock": {
+        "format": "  {:%H:%M}",
+        "tooltip-format": "  {:%A, %d %B %Y}"
+    },
+    "network": {
+        "format-wifi": "   {essid}",
+        "format-ethernet": "󰈀   Cable",
+        "format-disconnected": "󰤭   Sin red"
+    },
+    "pulseaudio": {
+        "format": "{icon}  {volume}%",
+        "format-muted": "󰖁  Mute",
+        "format-icons": {
+            "default": ["", "", ""]
+        }
+    },
+    "battery": {
+        "format": "{icon}  {capacity}%",
+        "format-icons": ["", "", "", "", ""]
+    }
+}
